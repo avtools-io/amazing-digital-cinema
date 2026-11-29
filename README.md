@@ -112,6 +112,7 @@ This list was inspired by the [awesome-broadcasting list](https://github.com/ebu
 ## Knowledge Sources
 
 - [Cinepedia](https://cinepedia.com/) – knowledge base about DCP mastering, delivery and exhibition.
+- [DCP Inside](https://sherpadown.net/dcp-inside/) - Excellent and deep technical resource on the DCP format (in French)
 - [Knut Erik Evensen](http://www.knuterikevensen.com/) – insights into DCP mastering, delivery and exhibition.
 - [Netflix TechBlog](https://netflixtechblog.com/) – learn about Netflix's world-class engineering efforts.
 
