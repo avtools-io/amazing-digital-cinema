@@ -409,6 +409,7 @@ This list was inspired by the [awesome-broadcasting list](https://github.com/ebu
 - [Dolby Log Analyzer](http://loganalyzer.dolbycustomer.com/) – a web app that scans Dolby D-cinema server logs to produce an overview.
 - [editingtools.io](https://en.editingtools.io/home/) – a collection of web-based generators, scripts and converters.
 - [kinofreund Services](https://www.kinofreund.com/services.php) – a collection of (partially free) online tools and services.
+- [Kit VFX Handle Pull](https://kit.chcbz.net/tools/shot-handle-pull/) – calculates inclusive frame ranges for VFX turnovers and reports short handles at source boundaries.
 - [Michael Cinquin tools](http://www.michaelcinquin.com/tools) – web tools, e.g. timecode calculator, DCP-subtitle creator and DCP versioning.
 - [Online Reg-XML MXF Dump Tool](https://registry.smpte-ra.org/apps/regxmldump/view/published/) – only a few bytes are uploaded to the server.
 
