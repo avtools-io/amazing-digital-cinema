@@ -409,6 +409,7 @@ This list was inspired by the [awesome-broadcasting list](https://github.com/ebu
 - [DIVO](https://divo.fishtank.cloud/) – a Dolby Vision HDR web tool. Parse, compare and edit Dolby Vision XML.
 - [Dolby Log Analyzer](http://loganalyzer.dolbycustomer.com/) – a web app that scans Dolby D-cinema server logs to produce an overview.
 - [editingtools.io](https://en.editingtools.io/home/) – a collection of web-based generators, scripts and converters.
+- [Frame Check](https://vanilla99.github.io/cut/frame/cinema/?lang=en) – checks subtitle placement against the active picture and a user-defined margin on a local screening proxy.
 - [kinofreund Services](https://www.kinofreund.com/services.php) – a collection of (partially free) online tools and services.
 - [Kit VFX Handle Pull](https://kit.chcbz.net/tools/shot-handle-pull/) – calculates inclusive frame ranges for VFX turnovers and reports short handles at source boundaries.
 - [Michael Cinquin tools](http://www.michaelcinquin.com/tools) – web tools, e.g. timecode calculator, DCP-subtitle creator and DCP versioning.
